@@ -1,0 +1,8 @@
+{
+  "/dashboard/page": "app/dashboard/page.js",
+  "/payments/page": "app/payments/page.js",
+  "/library/page": "app/library/page.js",
+  "/return-book/[id]/page": "app/return-book/[id]/page.js",
+  "/history/page": "app/history/page.js",
+  "/_not-found/page": "app/_not-found/page.js"
+}
